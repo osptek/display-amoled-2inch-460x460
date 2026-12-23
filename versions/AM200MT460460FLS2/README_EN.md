@@ -47,6 +47,7 @@
 | Datasheet | [`AM200MT460460FLS2.pdf`](./datasheets/AM200MT460460FLS2.pdf) |
 | CAD file | [`AM200MT460460FLS2.dwg`](./cad/AM200MT460460FLS2.dwg) |
 | Adapter materials | [`PNG-4.png`](./adapter/PNG-4.png) |
+| Adapter materials | [`2.0寸AMOLED转接板.step`](./adapter/2.0%E5%AF%B8AMOLED%E8%BD%AC%E6%8E%A5%E6%9D%BF.step) |
 | Adapter materials | [`ADP-AMOLED-200-MIPI-24P-V1.0.pdf`](./adapter/ADP-AMOLED-200-MIPI-24P-V1.0.pdf) |
 
 ## Repository layout

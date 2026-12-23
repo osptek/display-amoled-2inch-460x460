@@ -47,6 +47,7 @@
 | 规格文档 | [`AM200MT460460FLS2.pdf`](./datasheets/AM200MT460460FLS2.pdf) |
 | CAD 图纸 | [`AM200MT460460FLS2.dwg`](./cad/AM200MT460460FLS2.dwg) |
 | 转接板资料 | [`PNG-4.png`](./adapter/PNG-4.png) |
+| 转接板资料 | [`2.0寸AMOLED转接板.step`](./adapter/2.0%E5%AF%B8AMOLED%E8%BD%AC%E6%8E%A5%E6%9D%BF.step) |
 | 转接板资料 | [`ADP-AMOLED-200-MIPI-24P-V1.0.pdf`](./adapter/ADP-AMOLED-200-MIPI-24P-V1.0.pdf) |
 
 ## 仓库结构
